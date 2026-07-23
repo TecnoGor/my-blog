@@ -15,6 +15,7 @@
     --color-border-light: #3a3a3a;
     --color-success: #4caf50;
     --color-error: #f44336;
+    --color-opacity: 0.7;
 
     /* Typography */
     --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -391,7 +392,9 @@ input, textarea {
 .hero__image-placeholder {
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, var(--color-bg-secondary) 0%, var(--color-bg-tertiary) 100%);
+    background-image: url(https://avatars.githubusercontent.com/u/130939084?v=4&size=64);
+    background-size: contain;
+    /* background: linear-gradient(135deg, rgba(var(--color-bg-secondary), var(--color-opacity)) 0%, rgba(var(--color-bg-tertiary), var(--color-opacity)) 100%); */
     border-radius: var(--radius-xl);
     display: flex;
     align-items: center;
@@ -423,7 +426,9 @@ input, textarea {
 .about__image-placeholder {
     width: 100%;
     aspect-ratio: 1;
-    background: linear-gradient(135deg, var(--color-bg-secondary) 0%, var(--color-bg-tertiary) 100%);
+    background-image: url('../images/My_photo.png');
+    background-size: contain;
+    /* background: linear-gradient(135deg, var(--color-bg-secondary) 0%, var(--color-bg-tertiary) 100%); */
     border-radius: var(--radius-xl);
     display: flex;
     align-items: center;
